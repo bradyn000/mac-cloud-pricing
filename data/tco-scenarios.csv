@@ -1,0 +1,13 @@
+scenario,provider,assumptions,estimated_total_usd,notes
+24-hour smoke test,Scaleway M4-S,"24 x €0.22/h",~$5.80,"Check Apple silicon 24h rule & MDM limits"
+24-hour smoke test,MacVeo,"Day pass (M4/M6 16 GB or M6 24 GB)","$15-$17","$0 setup; clock starts when provisioned and ready"
+24-hour smoke test,AWS EC2 Mac,"24 x $1.23/h + gp3/IP/egress","~$33-$40","$29.52 compute only for 24h dedicated host"
+1-week sprint,GitHub-hosted macOS,"1,000 billable minutes","$62-$102","$0.062/min standard; $0.102/min M2 Pro"
+1-week sprint,MacVeo,"1-week CI pass (M4 / M6 16 / M6 24)","$49-$65","$0 setup; warm local SSD caches"
+1-week sprint,MacRun / MacRent,"1-week pass","$59-$99","MacRun $59; MacRent $89 (M4) / $99 (M6)"
+1-month build node,"AWS EC2 Mac","730h M4 + 500 GB gp3 + IPv4 + 5 TB egress (~+$33 if NAT)","~$1,392-$1,425","$898 compute + $40 gp3 + $3.65 IP + $450 egress"
+1-month build node,"MacVeo M6 24/512 CI","Monthly Bare Metal + Unmetered bandwidth*",$169,"M4 CI $119; M6 16 CI $139 (256 GB)"
+1-month build node,"Scaleway / OakHost / MacMetro / GreenMini","M4/M6 16 GB + 500 GB + 5 TB model","$95-$181","GreenMini ~$150 mo 1 (~$95 after); MacMetro $109; OakHost ~$126; Scaleway ~$181"
+Heavy Xcode / LLM (32-48 GB),"AWS EC2 Mac M4 Pro 48 GB","730h x $1.97/h compute only",~$1438,"Storage, IPv4, NAT and egress extra"
+Heavy Xcode / LLM (32-48 GB),"MacVeo M6 32/512 & M5 Pro 48/1TB","Monthly Bare Metal CI / Desktop","$209-$299","M5 Pro optional $149 build fee on 1-mo order ($0 from 3 mo)"
+Heavy Xcode / LLM (32-48 GB),"OakHost / JUUZ / Mac Mini Vault","32 GB to 64 GB monthly tiers","$191-$314.99","OakHost 32/1T €174 (~$191); JUUZ 32/256 €209 (~$230); MMV M4 Pro 64 GB $274.99-$314.99"
