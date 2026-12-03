@@ -14,6 +14,11 @@ An independent market comparison of **18 dedicated Mac mini cloud providers and 
 - [GitHub Actions macOS Runner Break-Even & Cache Math](https://macveo.com/github-actions-macos-runner)
 - [MacStadium & MacinCloud Alternatives](https://macveo.com/macstadium-alternative)
 - [Apple macOS License §3 & 24-Hour Cloud Rental Rules](https://macveo.com/apple-macos-license-cloud-rental)
+- [AWS EC2 Mac Alternative & Hidden Egress TCO](https://macveo.com/aws-ec2-mac-alternative)
+- [Rent a Dedicated Mac mini for a Day or Week](https://macveo.com/rent-mac-mini-for-a-day)
+- [Dedicated Cloud Mac for 24/7 Claude Code & Codex Agents](https://macveo.com/cloud-mac-for-claude-code)
+- [Build & Sign iOS Apps from Windows or Linux](https://macveo.com/build-ios-on-windows-linux)
+- [MacRun Alternative (24/32/48 GB RAM & Colocation Facility)](https://macveo.com/macrun-alternative)
 
 ---
 
@@ -103,5 +108,5 @@ MacVeo provides a dedicated `1 Gbps` port on a `10 Gbps` rack uplink with **Unme
 ## Maintenance & Disclosure
 
 Maintained by **MacVeo** (**ITRUL LLC**, Charlotte, NC · SOC 1, SOC 2, PCI DSS and HIPAA-certified colocation facility with 24/7 on-site NOC — facility certifications, not MacVeo software).  
-Contact: `info@itrul.com` · Pre-order / Early access: [macveo.com](https://macveo.com/)  
+Contact: `info@macveo.com` · Pre-order / Early access: [macveo.com](https://macveo.com/) · Portal: [cloud.macveo.com](https://cloud.macveo.com/)  
 Corrections and vendor pricing PRs are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
